@@ -40,18 +40,16 @@
 <body>
 <header>
   <div class="wrap">
-    <div class="brand"><span class="dot">PK</span> PesaFlow</div>
+    <div class="brand"><span class="dot">PF</span> PesaFlow</div>
     <h1>Privacy Policy</h1>
-    <p>Last updated: 23 November 2026</p>
+    <p>Last updated: 16 December 2026</p>
   </div>
 </header>
 <main class="wrap">
-  <p class="lead"><strong>The one-line version: everything stays on your phone.</strong>
-     PesaFlow has no servers, no account, and uploads nothing about you.</p>
-
-  <p>PesaFlow turns the payment notification messages you already receive (M-Pesa and
-     bank SMS) into a private cash-management dashboard. This policy explains exactly
-     what the app accesses and what it does — and does not — do with it.</p>
+  <p class="lead">PesaFlow turns the payment messages you already receive (M-Pesa,
+     Airtel Money and bank SMS) into a private, on-device cash-management dashboard.
+     It has no servers and no account, and it uploads nothing about you. This policy
+     explains exactly what the app accesses and what it does — and does not — do with it.</p>
 
   <h2>What PesaFlow accesses</h2>
   <table>
@@ -61,7 +59,6 @@
       <td>To read the amount, party, fee, balance, date and reference and show them on your dashboard</td>
       <td>Parsed and stored <strong>only</strong> in the app's private on-device database</td>
     </tr>
-    <tr><td>Nothing else</td><td>—</td><td>—</td></tr>
   </table>
   <p>PesaFlow does <strong>not</strong> read your contacts, your location, your other
      (non-payment) messages, your call logs, or any account credentials.</p>
@@ -76,7 +73,7 @@
         from your Messages app. Nothing automated.</li>
     <li><strong>Full inbox scan (optional).</strong> With your explicit permission,
         PesaFlow can scan payment messages already in your inbox from known financial
-        senders (M-Pesa, banks) to build your history. It is <strong>off by
+        senders (M-Pesa, Airtel Money, banks) to build your history. It is <strong>off by
         default</strong>, opt-in, read-only, limited to those senders, processed on
         your device, and you can revoke SMS access anytime in Android Settings.</li>
   </ul>
@@ -103,8 +100,8 @@
   <h2>Permissions summary (for app-store reviewers)</h2>
   <table>
     <tr><th>Permission</th><th>Use</th></tr>
-    <tr><td><code>READ_SMS</code> / <code>RECEIVE_SMS</code></td>
-        <td>Optional full-inbox scan of payment messages from known financial senders, on-device only. Off by default; shown with a prominent in-app disclosure before the request.</td></tr>
+    <tr><td><code>READ_SMS</code></td>
+        <td>Optional full-inbox scan of payment messages from known financial senders (M-Pesa, Airtel Money, banks), on-device only. Off by default; shown with a prominent in-app disclosure before the request. (<code>RECEIVE_SMS</code> is not requested — the app has no SMS receiver.)</td></tr>
     <tr><td>SMS User Consent API</td>
         <td>One-tap, per-message capture of new payment SMS. Requests no permission.</td></tr>
     <tr><td><code>INTERNET</code></td>
@@ -116,7 +113,7 @@
   <div class="contact">
     <h2 style="margin-top:0">Contact</h2>
     <p style="margin:0">Questions about this policy or your data:
-       <a href="mailto:reachme@kelvinnjoka.com">reachme@kelvinnjoka.com</a></p>
+       <a href="mailto:k3lvinlabs@gmail.com">k3lvinlabs@gmail.com</a></p>
   </div>
 
   <p class="foot">PesaFlow — cash management from the payment messages you already receive.
